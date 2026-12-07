@@ -98,7 +98,9 @@ Contoso wants to automatically notify the facilities team whenever a new high-pr
 
 ## Task 3: Configure the priority condition
 
-1. In the **Copilot** pane on the right, enter the following command: `Add a condition to see if the Priority is equal to high`.
+1. Below the **Get a row by ID** action, select **+** to add an action.
+
+1. Search for `Condition` and select **Condition** under **Control**.
 
     We only want to send a notification for high-priority requests. Add a condition to check the priority value.
 
@@ -119,16 +121,20 @@ Now that we have our condition, we are going to configure the notification email
 
 1. In the If **True/Yes** branch of the condition, select the **+** button to **Add an action**.
 
-1. Search for **"Send an email"** and select **Send an email (V2)** from the **Office 365 Outlook** connector.
+1. Search for `Send an email` and select **Send an email (V2)** from the **Office 365 Outlook** connector.
 
     ![Screenshot showing configuring Outlook](media/90a78880d424996acdc268aa22b2935a.png)
 
+ 1. Configure the connection as follows:
+    - **Connection name:** Outlook
+    - **Authentication Type:** Office 365 (sign in as user)
+
 1. Select **Sign in** and select the **MOD Administrator** account
 
-> [!NOTE]
-> You may need to select the **Sign in** button. *(You may receive a browser had blocked the connection authentication popup window. If so, select the Popup icon in the address bar and choose Always allow pop-ups and redirects from https://make.powerautomate.com)*
+   > [!NOTE]
+   > You may receive a browser had blocked the connection authentication popup window. If so, select the Popup icon in the address bar and choose Always allow pop-ups and redirects from `https://make.powerautomate.com`
 
-4. Configure the email:
+1. Configure the email:
     - **To:** Enter your own email address (for testing purposes).
     - **Subject:** Enter `High Priority Facility Request:` and insert the **Request Title** from Dynamic content.
     - **Body:** Enter `A new high-priority facilities request has been submitted.` and add the following fields from **Dynamic content** under **Get a row by ID** on separate lines:
