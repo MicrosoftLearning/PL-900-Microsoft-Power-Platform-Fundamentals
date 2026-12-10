@@ -97,7 +97,7 @@ In this task, you will:
 
 The first thing we want to do is to customize the main screen to include a welcome message that includes the logged in users name.
 
-1.  On the **Facility Request screen** (the default screen), select the **Facility Requests** header.
+1. In **Tree view**, expand the **Facility Requests screen** (the default screen) and select the header container at the top of the screen. The container might be named **TableNameContainer1**.
 1.  Select the **+ Insert** dropdown menu, and then select **Text Label**.
 1.  Set the **Value** of the **Text Label** field to **"Welcome"**
 1.  Format **Text Value** field as follows:
@@ -105,7 +105,7 @@ The first thing we want to do is to customize the main screen to include a welco
     -   **Font Color:** White
     -   **Background Color:** Blue
     -   **Text alignment:** Right
-    -   **Height:** 52
+    -   **Height:** 68
 1.  With the same item selected, insert another **Text Label** field.
 1.  Set the **Text** property to **User().FullName**
 1.  Format Text Value Field as follows:
@@ -113,7 +113,7 @@ The first thing we want to do is to customize the main screen to include a welco
     -   **Font Color:** White
     -   **Background Color:** Blue
     -   **Alignment:** Right
-    -   **Height:** 52
+    -   **Height:** 68
     -   **Width:** 225
 1.  Your new header will resemble the image below:
 
@@ -158,6 +158,7 @@ The first thing we want to do is to customize the main screen to include a welco
 1.  Select **+ Insert**, and then select **Button**.
     -   Set the button's **Text** property to `"Submit"`.
     -   Set the button's **OnSelect** property to the following formula:
+    
     ```powerfx
     SubmitForm(Form2); Navigate('Facility Requests screen')
     ```
@@ -171,9 +172,10 @@ The first thing we want to do is to customize the main screen to include a welco
 1.  On the **Command bar**, select **+ Insert**, and then select **Button**.
     -   Set the button's **Text** property to `"New Room"`.
     -   Set the button's **OnSelect** property to the following formula:
-        ```powerfx
-        NewForm(Form2); Navigate('New Room Screen')
-        ```
+        
+    ```powerfx
+    NewForm(Form2); Navigate('New Room Screen')
+    ```
 
     ![Screenshot showing Navigate Formula](media/5eb1b1da01b62bb251f6c5a878a43fe1.png)
 

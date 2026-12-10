@@ -75,7 +75,7 @@ Next, we will need to create some columns to store information from each request
 | **Column Display Name** | **Data Type**          | **Additional Settings**                                        |
 |-------------------------|------------------------|----------------------------------------------------------------|
 | Description             | Multiple Lines of Text | Max length: 2000                                               |
-| Date Requested          | Date Only              | Behavior: User Local                                           |
+| Date Requested          | Date Only              | Time zone adjustment: User Local                                           |
 | Estimated Cost          | Currency               | Leave defaults                                                 |
 | Category                | Choice                 | Choices: Maintenance, Equipment, Supplies, Room Setup, Other   |
 | Priority                | Choice                 | Choices: Low (1), Medium (2), High (3), Urgent (4)                             |
@@ -203,7 +203,7 @@ There are many ways that you can build tables in Dataverse. In addition to the m
     ![Screenshot showing renaming a table](media/f43bbdbb9e05fe968b5f6cd301ad6b46.png)
 
 1. Next, we are going to rename the **New Column** to **Room Name**.
-    - In the Copilot pane, enter the text: `Rename New Column in the Room table to Room Name`.
+    - In the Copilot pane, enter the text: `Rename New column in the Room table to Room Name`.
 
     Next, we need to add some additional new columns to the table:
 
