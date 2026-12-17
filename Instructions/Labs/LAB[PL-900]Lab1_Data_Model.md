@@ -189,6 +189,9 @@ Next, we are going to add some sample data so when we build apps from the tables
 
 There are many ways that you can build tables in Dataverse. In addition to the manual way we just did, you can also use tools like Copilot to assist you.
 
+> [!NOTE]
+> If the Copilot pane is not available in your lab environment, skip the Copilot steps in Task 1 and complete **Manual fallback: Create the Room table without Copilot** instead. The fallback includes the sample data. After completing either path, continue to Task 2.
+
 > [!IMPORTANT]
 > When using Copilot your results can sometimes vary. For that reason, we are going to provide more guidance than specific step by steps to reflect the actual experience a bit more.
 
@@ -239,6 +242,50 @@ There are many ways that you can build tables in Dataverse. In addition to the m
 
 1. In the **Done working?** dialog, select **Save and exit**.
 
+Continue to **Task 2**. Do not complete the manual fallback.
+
+### Manual fallback: Create the Room table without Copilot
+
+Complete this section only if the Copilot pane is not available. If you have already saved a **Room** table while attempting the Copilot steps, open that table, check that its primary column is named **Room Name**, and add only the missing columns and sample records instead of creating duplicates.
+
+1. In the left navigation pane, select **Tables**.
+
+1. Select **+ New table**, and then select **Table (advanced properties)**.
+
+1. In the table **Properties** panel, set the **Display name** to **Room**. Leave the auto-populated plural name.
+
+1. Select the **Primary Column** tab, and set the **Display name** to **Room Name**.
+
+1. Select **Save** to create the table.
+
+1. Under **Schema**, select **Columns**, and then select **+ New column**.
+
+1. Set the **Display name** to **Campus** and the **Data type** to **Single line of text** with the **Text** format. Leave the other settings at their defaults, and select **Save**.
+
+1. Repeat the previous two steps to create the following columns:
+
+    | **Column Display Name** | **Data Type** |
+    |-------------------------|---------------|
+    | Building                | Single line of text (Text) |
+    | Floor                   | Single line of text (Text) |
+    | Conference Room         | Yes/No        |
+
+1. Verify that the **Room** table contains **Room Name**, **Campus**, **Building**, **Floor**, and **Conference Room**.
+
+1. In the left navigation pane, select **Tables**, select **All**, and open the **Room** table.
+
+1. Under **Room columns and data**, select **Edit**. If a column is not displayed, use **+ more** to select it.
+
+1. Select **+ New row** (or select the first empty row) and enter the following sample records. Use the **Room Name** column for the room identifiers:
+
+    | **Room Name** | **Campus** | **Building**  | **Floor** | **Conference Room** |
+    |---------------|------------|---------------|-----------|---------------------|
+    | 301 A         | North      | HighPoint     | 3         | Yes                 |
+    | 233           | South      | Seirra        | 2         | No                  |
+    | 401 B         | East       | Jacobson      | 4         | Yes                 |
+
+1. After entering all records, verify that the three rooms and their column values appear correctly in the grid. Continue to Task 2 to create the lookup column.
+
 ## Task 2: Create a Room Lookup field in the Facility Request table.
 
 Next, we are going to add a lookup column to the Facility Request table, that will allow you to select a room from the Rooms table.
@@ -259,8 +306,6 @@ Next, we are going to add a lookup column to the Facility Request table, that wi
     ![Screenshot showing a new column.](media/598a2ef98951783cd5f79e363286b725.png)
 
 1. Select the **Save** button.
-
-
 
 
 
